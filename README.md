@@ -19,7 +19,7 @@ database yet.
 | 2D array | `ParkingGrid`, `ParkingSpace` | Physical 5 x 10 layout | O(1) access, assign, release; O(1) occupancy counter |
 | Circular-array queue | `VehicleQueue` | Waiting vehicles (FIFO) | O(1) enqueue, dequeue, peek; O(Q) fair skipping |
 | Hash table (separate chaining) | `VehicleHashTable` | Plate to active vehicle lookup | Average O(1) put, get, remove; worst case O(N) |
-| Linear search | `VehicleHashTable.linearSearch` | Baseline and verification | O(N), reports records inspected |
+
 | Array-based min-heap | `ParkingMinHeap` | Picking the best available space | O(log N) insert and extractMin; O(1) peekMin |
 
 ## Other Components
